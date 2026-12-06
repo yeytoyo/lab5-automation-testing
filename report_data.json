@@ -1,0 +1,15 @@
+{
+    "project": "Lab 5 - UI testing with Playwright",
+    "website": "https://www.saucedemo.com/",
+    "tests": {
+        "initial_run": 0,
+        "wrong_url_experiment": 1,
+        "restored_test": 0
+    },
+    "screenshots": [
+        "screenshots/01_login.png",
+        "screenshots/02_inventory.png",
+        "screenshots/03_cart.png"
+    ],
+    "created_at": "2026-12-06 20:43:35"
+}
