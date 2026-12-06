@@ -20,7 +20,7 @@ def test_successful_login(page):
     page.locator("#password").fill("secret_sauce")
     page.locator("#login-button").click()
 
-    expect(page).to_have_url(BASE_URL + "inventory.html")
+    expect(page).to_have_url(BASE_URL + "incorrect.html")
     expect(page.locator(".inventory_list")).to_be_visible()
 
 
